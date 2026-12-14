@@ -1,0 +1,76 @@
+/* IRAD — generated from tokens.json by build-tokens.mjs. Do not edit by hand. */
+
+:root, [data-theme="cinema"] {
+  --navy: #0A1628;
+  --glass: #1E3A8A;
+  --platinum: #E2E8F0;
+  --white: #FFFFFF;
+  --gold: #D4AF37;
+  --ground: var(--navy);
+  --surface: #13223D;
+  --surface-glass: var(--glass);
+  --line: #2A3B57;
+  --line-strong: #64748B;
+  --ink: var(--platinum);
+  --ink-muted: #94A3B8;
+  --on-glass: var(--white);
+  --accent: var(--gold);
+  --accent-fill: var(--gold);
+  --on-accent: var(--navy);
+  --link: #8FA8F0;
+  --path-silver: var(--platinum);
+  --path-gold: var(--gold);
+  --danger: #F87171;
+  --glow-gold: 0 0 32px rgba(212,175,55,0.35);
+  --elevation: 0 16px 40px rgba(3,8,18,0.6);
+}
+
+[data-theme="paper"] {
+  --ground: #F5F7FA;
+  --surface: var(--white);
+  --surface-glass: var(--glass);
+  --line: #D5DCE6;
+  --line-strong: #64748B;
+  --ink: var(--navy);
+  --ink-muted: #475569;
+  --on-glass: var(--white);
+  --accent: #8A6A0F;
+  --accent-fill: var(--gold);
+  --on-accent: var(--navy);
+  --link: var(--glass);
+  --path-silver: #94A3B8;
+  --path-gold: var(--gold);
+  --danger: #B42318;
+  --elevation: 0 8px 24px rgba(10,22,40,0.12);
+}
+
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --radius-0: 0px;
+  --radius-sm: 2px;
+  --radius-md: 6px;
+  --radius-node: 999px;
+  --stroke-hair: 1px;
+  --stroke-path: 2px;
+  --font-display: "Reem Kufi", "IBM Plex Sans Arabic", sans-serif;
+  --font-sans: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+  --font-verse: "Amiri", "Traditional Arabic", serif;
+}
+
+.ir-display-xl { font-family: var(--font-display); font-size: 72px; line-height: 88px; font-weight: 600; }
+.ir-display { font-family: var(--font-display); font-size: 48px; line-height: 64px; font-weight: 600; }
+.ir-figure { font-family: var(--font-display); font-size: 56px; line-height: 64px; font-weight: 500; }
+.ir-title { font-family: var(--font-sans); font-size: 32px; line-height: 48px; font-weight: 600; }
+.ir-heading { font-family: var(--font-sans); font-size: 24px; line-height: 36px; font-weight: 600; }
+.ir-body-lg { font-family: var(--font-sans); font-size: 20px; line-height: 34px; font-weight: 400; }
+.ir-body { font-family: var(--font-sans); font-size: 16px; line-height: 28px; font-weight: 400; }
+.ir-caption { font-family: var(--font-sans); font-size: 14px; line-height: 22px; font-weight: 500; }
+.ir-label { font-family: var(--font-sans); font-size: 13px; line-height: 20px; font-weight: 600; letter-spacing: 0.08em; }
+.ir-verse { font-family: var(--font-verse); font-size: 40px; line-height: 80px; font-weight: 400; }

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="cinema">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IRAD — design system examples</title>
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../components.css">
+<style>
+  .ex-header { padding: var(--space-12) var(--space-12) var(--space-8); border-bottom: var(--stroke-hair) solid var(--line); }
+  .ex-header h1 { margin: 0; color: var(--ink); }
+  .ex-header p { margin: var(--space-2) 0 0; color: var(--ink-muted); }
+  .ex-section { padding: var(--space-8) var(--space-12); }
+  .ex-h { margin: 0 0 var(--space-4); color: var(--ink); }
+  .ex-latin { font: 600 13px/20px var(--font-sans); letter-spacing: .08em; color: var(--ink-muted); margin-inline-start: var(--space-2); }
+  .ex-themes { display: grid; gap: var(--space-4); }
+  .ex-frame { background: var(--ground); color: var(--ink); border: var(--stroke-hair) solid var(--line); overflow-x: auto; }
+</style>
+</head>
+<body>
+<header class="ex-header">
+<h1 class="ir-display-xl">إيراد</h1>
+<p class="ir-body-lg">مستشفى واحد… مسارات مترابطة — كل مكوّن في الوضعين الداكن والفاتح</p>
+</header>
+<section class="ex-section">
+<h2 class="ir-heading ex-h">مؤشر الأداء <span class="ex-latin ir-latin">StatCard</span></h2>
+<div class="ex-themes">
+<div class="ex-frame" data-theme="cinema"><div class="ir-row" style="align-items:stretch">
+<div class="ir-stat is-featured">
+<p class="ir-stat-label">نمو الإيرادات</p>
+<div class="ir-stat-figure">5,750,000<span class="ir-stat-unit">ريال</span></div>
+<div class="ir-stat-path"></div>
+<span class="ir-stat-from">من 2,400,000 ريال</span>
+<span class="ir-stat-change">▲ <span class="ir-latin">76.9%</span></span>
+</div>
+<div class="ir-stat">
+<p class="ir-stat-label">جودة التأمين الطبي</p>
+<div class="ir-stat-figure">87%</div>
+<div class="ir-stat-path"></div>
+<span class="ir-stat-from">من 62%</span>
+<span class="ir-stat-change">▲ <span class="ir-latin">+25 pts</span></span>
+</div>
+<div class="ir-stat">
+<p class="ir-stat-label">استرداد المديونيات</p>
+<div class="ir-stat-figure">720,000<span class="ir-stat-unit">ريال</span></div>
+<div class="ir-stat-path"></div>
+<span class="ir-stat-from">من 180,000 ريال</span>
+<span class="ir-stat-change">▲ <span class="ir-latin">300%</span></span>
+</div>
+</div></div>
+<div class="ex-frame" data-theme="paper"><div class="ir-row" style="align-items:stretch">
+<div class="ir-stat is-featured">
+<p class="ir-stat-label">نمو الإيرادات</p>
+<div class="ir-stat-figure">5,750,000<span class="ir-stat-unit">ريال</span></div>
+<div class="ir-stat-path"></div>
+<span class="ir-stat-from">من 2,400,000 ريال</span>
+<span class="ir-stat-change">▲ <span class="ir-latin">76.9%</span></span>
+</div>
+<div class="ir-stat">
+<p class="ir-stat-label">جودة التأمين الطبي</p>
+<div class="ir-stat-figure">87%</div>
+<div class="ir-stat-path"></div>
+<span class="ir-stat-from">من 62%</span>
+<span class="ir-stat-change">▲ <span class="ir-latin">+25 pts</span></span>
+</div>
+<div class="ir-stat">
+<p class="ir-stat-label">استرداد المديونيات</p>
+<div class="ir-stat-figure">720,000<span class="ir-stat-unit">ريال</span></div>
+<div class="ir-stat-path"></div>
+<span class="ir-stat-from">من 180,000 ريال</span>
+<span class="ir-stat-change">▲ <span class="ir-latin">300%</span></span>
+</div>
+</div></div>
+</div>
+</section>
+<section class="ex-section">
+<h2 class="ir-heading ex-h">الاسم على الشاشة <span class="ex-latin ir-latin">LowerThird</span></h2>
+<div class="ex-themes">
+<div class="ex-frame" data-theme="cinema"><div class="ir-row">
+<div class="ir-l3"><div class="ir-l3-bar"></div><div class="ir-l3-body">
+<p class="ir-l3-name">الأستاذ جسار محمد الضويحي</p>
+<p class="ir-l3-role">مدير إدارة تنمية الإيرادات</p>
+</div></div>
+</div></div>
+<div class="ex-frame" data-theme="paper"><div class="ir-row">
+<div class="ir-l3"><div class="ir-l3-bar"></div><div class="ir-l3-body">
+<p class="ir-l3-name">الأستاذ جسار محمد الضويحي</p>
+<p class="ir-l3-role">مدير إدارة تنمية الإيرادات</p>
+</div></div>
+</div></div>
+</div>
+</section>
+<section class="ex-section">
+<h2 class="ir-heading ex-h">التكريم <span class="ex-latin ir-latin">Honoree</span></h2>
+<div class="ex-themes">
+<div class="ex-frame" data-theme="cinema"><div class="ir-row" style="align-items:stretch">
+<div class="ir-honoree"><span class="ir-honoree-node"></span><p class="ir-honoree-title">الأستاذ</p><p class="ir-honoree-name">ماجد الرشيدان</p><p class="ir-honoree-for">تكريم الإنجاز</p></div>
+<div class="ir-honoree"><span class="ir-honoree-node"></span><p class="ir-honoree-title">الدكتور</p><p class="ir-honoree-name">رضي الكبيدان</p><p class="ir-honoree-for">تكريم الإنجاز</p></div>
+<div class="ir-honoree"><span class="ir-honoree-node"></span><p class="ir-honoree-title">صاحبة الفكرة</p><p class="ir-honoree-name">منظومة إيراد</p><p class="ir-honoree-for">تكريم بتكوين ضوئي</p></div>
+</div></div>
+<div class="ex-frame" data-theme="paper"><div class="ir-row" style="align-items:stretch">
+<div class="ir-honoree"><span class="ir-honoree-node"></span><p class="ir-honoree-title">الأستاذ</p><p class="ir-honoree-name">ماجد الرشيدان</p><p class="ir-honoree-for">تكريم الإنجاز</p></div>
+<div class="ir-honoree"><span class="ir-honoree-node"></span><p class="ir-honoree-title">الدكتور</p><p class="ir-honoree-name">رضي الكبيدان</p><p class="ir-honoree-for">تكريم الإنجاز</p></div>
+<div class="ir-honoree"><span class="ir-honoree-node"></span><p class="ir-honoree-title">صاحبة الفكرة</p><p class="ir-honoree-name">منظومة إيراد</p><p class="ir-honoree-for">تكريم بتكوين ضوئي</p></div>
+</div></div>
+</div>
+</section>
+<section class="ex-section">
+<h2 class="ir-heading ex-h">الأزرار <span class="ex-latin ir-latin">Button</span></h2>
+<div class="ex-themes">
+<div class="ex-frame" data-theme="cinema"><div class="ir-row">
+<button class="ir-btn ir-btn-primary">تفعيل إيراد</button>
+<button class="ir-btn ir-btn-secondary">عرض التقرير</button>
+<button class="ir-btn ir-btn-quiet">إلغاء</button>
+<button class="ir-btn ir-btn-secondary" disabled>غير متاح</button>
+</div></div>
+<div class="ex-frame" data-theme="paper"><div class="ir-row">
+<button class="ir-btn ir-btn-primary">تفعيل إيراد</button>
+<button class="ir-btn ir-btn-secondary">عرض التقرير</button>
+<button class="ir-btn ir-btn-quiet">إلغاء</button>
+<button class="ir-btn ir-btn-secondary" disabled>غير متاح</button>
+</div></div>
+</div>
+</section>
+<section class="ex-section">
+<h2 class="ir-heading ex-h">المسار <span class="ex-latin ir-latin">PathDivider</span></h2>
+<div class="ex-themes">
+<div class="ex-frame" data-theme="cinema"><div class="ir-stack">
+<div class="ir-path"><span class="ir-path-line"></span><span class="ir-path-label">مستشفى واحد… مسارات مترابطة</span><span class="ir-path-line"></span></div>
+<div class="ir-path"><span class="ir-path-line"></span><span class="ir-path-node"></span><span class="ir-path-line is-gold"></span></div>
+</div></div>
+<div class="ex-frame" data-theme="paper"><div class="ir-stack">
+<div class="ir-path"><span class="ir-path-line"></span><span class="ir-path-label">مستشفى واحد… مسارات مترابطة</span><span class="ir-path-line"></span></div>
+<div class="ir-path"><span class="ir-path-line"></span><span class="ir-path-node"></span><span class="ir-path-line is-gold"></span></div>
+</div></div>
+</div>
+</section>
+<section class="ex-section">
+<h2 class="ir-heading ex-h">الحالة <span class="ex-latin ir-latin">Badge</span></h2>
+<div class="ex-themes">
+<div class="ex-frame" data-theme="cinema"><div class="ir-row">
+<span class="ir-badge">مسودة</span>
+<span class="ir-badge ir-badge-gold">▲ محقق</span>
+<span class="ir-badge ir-badge-glass">رؤية 2027</span>
+</div></div>
+<div class="ex-frame" data-theme="paper"><div class="ir-row">
+<span class="ir-badge">مسودة</span>
+<span class="ir-badge ir-badge-gold">▲ محقق</span>
+<span class="ir-badge ir-badge-glass">رؤية 2027</span>
+</div></div>
+</div>
+</section>
+</body>
+</html>
